@@ -1,0 +1,38 @@
+# Data directories (user-provided, not part of the tool)
+data/
+backup/
+csv_output/
+
+# MariaDB/MySQL installation files
+bin/
+share/
+scripts/
+*.bat
+*.dmp
+*.pid
+*.ini
+
+# Generated output
+*.sql
+!recover.py
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Old scripts (superseded by recover.py)
+parse_frm.py
+extract_ibd.py
+
+# MariaDB source files
+COPYING
+CREDITS
+THIRDPARTY
+
+# Claude
+.claude/
